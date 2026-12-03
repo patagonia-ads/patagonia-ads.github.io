@@ -1,0 +1,29 @@
+# Secretos y credenciales: nunca van al repo.
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+client_secret*.json
+service-account*.json
+*-sa.json
+token*.json
+secrets.*
+*.secret
+.netrc
+.npmrc
+.pypirc
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
